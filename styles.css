@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Red Hat Display', sans-serif;
+    background-color: #e0e8ff; /* لون خلفية ثابت */
+    background-image: url('./images/pattern-background-desktop.svg');
+    background-repeat: no-repeat;
+    background-size: contain; /* أو استخدم cover حسب الصورة */
+    background-position: top center;
+    min-height: 100vh; /* بدل height: 200px */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-summary {
+    background-color: #ffffff;
+    width: 450px;
+    height: 600px;
+    border-radius: 25px;
+    margin: 50px auto;
+}
+
+.order-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+.order-details h1 {
+    color: hsl(223, 47%, 23%);
+    font-weight: 900;
+    margin: 20px 30px;
+    font-size: 27px;
+
+}
+
+.order-details p {
+    color: hsl(224, 23%, 55%);
+    font-weight: 500;
+    font-size: 16px;
+    margin: 20px 30px;
+    margin: 15px auto;
+    width: 290px;
+}
+
+.order-details {
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.buttons .pay {
+    width: 70%;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0px 10px 20px hsl(245, 75%, 52%, 0.3);
+}
+.buttons .pay:hover {
+    background-color: hsl(245, 75%, 60%);
+}
+
+.buttons .cancel-button {
+    width: 70%;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+    color: #7f84a1;
+    font-size: 14px;
+    font-weight: 600;
+}
+.buttons .cancel-button:hover {
+    color: #27304d;
+}
+
+.plan-details {
+    background-color: #f8f9fe;
+    padding: 25px;
+    border-radius: 25px;
+    margin: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan{
+    position: relative;
+    right: 50px;
+}
+.plan-type{
+    font-weight: 900;
+    color: hsl(223, 47%, 23%);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.plan-price{
+    font-weight: 700;
+    color: hsl(224, 23%, 55%);
+    font-size: 14px;
+    position: relative;
+    right: 3px;
+}
+.change-plan a{
+    font-weight: 700;
+    color: hsl(245, 75%, 52%);
+    font-size: 14px;
+}
+.change-plan a:hover {
+    text-decoration: none;
+    opacity: 0.8;
+}
